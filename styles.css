@@ -149,7 +149,30 @@ body {
     align-self: center;
     text-align: center;
     text-wrap: wrap;
-    max-width: 150px;
-    min-width: 150px;
+    width: 150px;
 }
 
+.quote-section {
+    min-height: 300px;
+    align-items: center;
+    justify-content: center;
+    background-color: #E5E7EB;
+}
+
+.quote-wrapper {
+    max-width: 750px;
+    width: 100%;
+}
+
+.quote {
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 300;
+    font-style: italic;
+}
+
+.quote-source {
+    font-weight: 700;
+    font-size: 24px;
+    text-align: right;
+}
