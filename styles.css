@@ -9,7 +9,7 @@
 }
 body {
     margin: 0;
-    background-color: #111;
+    background-color: #1F2937;
 }
 
 .light {
@@ -216,4 +216,14 @@ body {
     padding: 5px 30px;
     border-radius: 5px;
     color: #F9FAF8;
+}
+
+.footer {
+    justify-content: center;
+    align-items: center;
+    min-height: 75px;
+}
+
+.footer-text {
+    color: #E5E7EB;
 }
